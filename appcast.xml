@@ -6,19 +6,20 @@
     <description>PromptKey release feed</description>
     <language>en</language>
     <item>
-      <title>PromptKey 0.1.0 (20)</title>
+      <title>PromptKey 0.1.0 (21)</title>
       <link>https://nikocode.github.io/promptkey/</link>
-      <sparkle:version>20</sparkle:version>
+      <sparkle:version>21</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Sat, 21 Nov 2026 03:11:07 +0000</pubDate>
-      <description sparkle:format="plain-text"><![CDATA[
-- The brief microphone popup is gone. The usual Listening indicator appears when audio reaches PromptKey.
-- A microphone start that receives no audio times out and offers recovery instructions.
-- PromptKey avoids decoding identical audio again after an empty Apple Speech result. If a final result cannot be used after a partial was displayed, that session's recording and partial are available for recovery.
-- If writing to the clipboard fails, PromptKey stops before sending Paste and preserves any newer copy.
-]]></description>
-      <enclosure url="https://nikocode.github.io/promptkey/downloads/PromptKey-current.dmg" sparkle:edSignature="VFT1htfpJyNOP5Qy8I743sQdEt2YILDAm3LLjcugs11tRVy3Zdor3lDxLUD4JSLNiMe14E1qorxBLYOAk+rRAA==" length="24468933" type="application/octet-stream" />
+      <pubDate>Tue, 01 Dec 2026 03:53:15 +0000</pubDate>
+      <description sparkle:format="plain-text">Your selected listening graphic appears as soon as recording begins. When you release the key, PromptKey switches directly to your processing animation, then returns to the small idle pill.
+
+If Whisper produces a severely repetitive result, PromptKey holds it for review before pasting. You can retry the recording from the main window.
+
+Dictation mode preserves signed numbers, percentages, degree signs, and underscores in identifiers. If final processing stalls for 30 seconds, you can choose to keep the captured recording for recovery.
+
+On a shared Mac, other accounts can now open PromptKey when it is installed in Applications.</description>
+      <enclosure url="https://github.com/Nikocode/promptkey/releases/download/v0.1.0-b21/PromptKey-current.dmg" sparkle:edSignature="MVvCzuZepIJngPtcSLNgB87xXVlyRve2hKlUm5edi9IIFkUqIkGdkU+M3mb9/oJCKQlkmJf1ypNJQZcqCeolBw==" length="24639137" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
