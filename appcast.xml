@@ -6,20 +6,14 @@
     <description>PromptKey release feed</description>
     <language>en</language>
     <item>
-      <title>PromptKey 0.1.0 (21)</title>
+      <title>PromptKey 0.1.0 (22)</title>
       <link>https://nikocode.github.io/promptkey/</link>
-      <sparkle:version>21</sparkle:version>
+      <sparkle:version>22</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 01 Dec 2026 03:53:15 +0000</pubDate>
-      <description sparkle:format="plain-text">Your selected listening graphic appears as soon as recording begins. When you release the key, PromptKey switches directly to your processing animation, then returns to the small idle pill.
-
-If Whisper produces a severely repetitive result, PromptKey holds it for review before pasting. You can retry the recording from the main window.
-
-Dictation mode preserves signed numbers, percentages, degree signs, and underscores in identifiers. If final processing stalls for 30 seconds, you can choose to keep the captured recording for recovery.
-
-On a shared Mac, other accounts can now open PromptKey when it is installed in Applications.</description>
-      <enclosure url="https://github.com/Nikocode/promptkey/releases/download/v0.1.0-b21/PromptKey-current.dmg" sparkle:edSignature="MVvCzuZepIJngPtcSLNgB87xXVlyRve2hKlUm5edi9IIFkUqIkGdkU+M3mb9/oJCKQlkmJf1ypNJQZcqCeolBw==" length="24639137" type="application/octet-stream" />
+      <pubDate>Sat, 05 Dec 2026 01:57:26 +0000</pubDate>
+      <description sparkle:format="plain-text">PromptKey now leaves the clipboard alone when it cannot preserve an existing format. It also reports restoration errors separately from paste dispatch.</description>
+      <enclosure url="https://github.com/Nikocode/promptkey/releases/download/v0.1.0-b22/PromptKey-current.dmg" sparkle:edSignature="CQZ//Mnbvgo4u5R22LXDh7s2lP1ijLZ4njKnHePq6LX+7nQqCUhEPTeizZDv+uN0J2YA+k4kX34Bw9sffMlRCA==" length="24641246" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
